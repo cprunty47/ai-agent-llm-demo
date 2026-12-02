@@ -1,12 +1,12 @@
 # MyConsoleApp
 
-This is a simple console application built using .NET 6.
+This is a simple console application built using .NET 10.
 
 ## Getting Started
 
 To build and run this application, follow these steps:
 
-1. **Prerequisites**: Ensure you have the .NET 6 SDK installed on your machine. You can download it from the official .NET website.
+1. **Prerequisites**: Ensure you have the .NET 10 SDK installed on your machine. You can download it from the official .NET website.
 
 2. **Clone the Repository**: If you haven't already, clone the repository to your local machine.
 
